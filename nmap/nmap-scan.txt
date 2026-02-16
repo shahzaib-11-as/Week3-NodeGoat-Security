@@ -1,0 +1,71 @@
+Microsoft Windows [Version 10.0.19045.6466]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\MAK>nmap --version
+Nmap version 7.98 ( https://nmap.org )
+Platform: i686-pc-windows-windows
+Compiled with: nmap-liblua-5.4.8 openssl-3.0.17 nmap-libssh2-1.11.1 nmap-libz-1.3.1 nmap-libpcre2-10.45 Npcap-1.83 nmap-libdnet-1.18.0 ipv6
+Compiled without:
+Available nsock engines: iocp poll select
+
+C:\Users\MAK>nmap -p 4000 localhost
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-01-10 17:22 +0500
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.0010s latency).
+Other addresses for localhost (not scanned): ::1
+
+PORT     STATE SERVICE
+4000/tcp open  remoteanything
+
+Nmap done: 1 IP address (1 host up) scanned in 0.63 seconds
+
+C:\Users\MAK>nmap -sV -p 4000 localhost
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-01-10 21:09 +0500
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.0010s latency).
+Other addresses for localhost (not scanned): ::1
+
+PORT     STATE SERVICE         VERSION
+4000/tcp open  remoteanything?
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port4000-TCP:V=7.98%I=7%D=1/10%Time=696279DC%P=i686-pc-windows-windows%
+SF:r(GetRequest,384,"HTTP/1\.1\x20302\x20Found\r\nContent-Security-Policy:
+SF:\x20default-src\x20'self';\x20script-src\x20'self';\x20style-src\x20'se
+SF:lf';\x20img-src\x20'self';\x20connect-src\x20'self';\x20font-src\x20'se
+SF:lf';\x20object-src\x20'none';\x20frame-ancestors\x20'none'\r\nX-Content
+SF:-Security-Policy:\x20default-src\x20'self';\x20script-src\x20'self';\x2
+SF:0style-src\x20'self';\x20img-src\x20'self';\x20connect-src\x20'self';\x
+SF:20font-src\x20'self';\x20object-src\x20'none';\x20frame-ancestors\x20'n
+SF:one'\r\nX-WebKit-CSP:\x20default-src\x20'self';\x20script-src\x20'self'
+SF:;\x20style-src\x20'self';\x20img-src\x20'self';\x20connect-src\x20'self
+SF:';\x20font-src\x20'self';\x20object-src\x20'none';\x20frame-ancestors\x
+SF:20'none'\r\nX-DNS-Prefetch-Control:\x20off\r\nX-Frame-Options:\x20DENY\
+SF:r\nX-Download-Options:\x20noopen\r\nX-Content-Type-Options:\x20nosniff\
+SF:r\nReferrer-Policy:\x20no-referrer\r\nX-XSS-Protection:\x201;\x20mode=b
+SF:lock\r\nLocation:\x20/login\r\nVary:\x20Accept\r\nContent-Type:\x20text
+SF:/plain;\x20charset=utf-8\r\nContent-Length:\x2028\r\nDate:\x20Sat,\x201
+SF:0\x20Jan\x202026\x2016:10:04\x20GMT\r\nConnection:\x20close\r\n\r\nFoun
+SF:d\.\x20Redirecting\x20to\x20/login")%r(NoMachine,2F,"HTTP/1\.1\x20400\x
+SF:20Bad\x20Request\r\nConnection:\x20close\r\n\r\n")%r(HTTPOptions,385,"H
+SF:TTP/1\.1\x20200\x20OK\r\nContent-Security-Policy:\x20default-src\x20'se
+SF:lf';\x20script-src\x20'self';\x20style-src\x20'self';\x20img-src\x20'se
+SF:lf';\x20connect-src\x20'self';\x20font-src\x20'self';\x20object-src\x20
+SF:'none';\x20frame-ancestors\x20'none'\r\nX-Content-Security-Policy:\x20d
+SF:efault-src\x20'self';\x20script-src\x20'self';\x20style-src\x20'self';\
+SF:x20img-src\x20'self';\x20connect-src\x20'self';\x20font-src\x20'self';\
+SF:x20object-src\x20'none';\x20frame-ancestors\x20'none'\r\nX-WebKit-CSP:\
+SF:x20default-src\x20'self';\x20script-src\x20'self';\x20style-src\x20'sel
+SF:f';\x20img-src\x20'self';\x20connect-src\x20'self';\x20font-src\x20'sel
+SF:f';\x20object-src\x20'none';\x20frame-ancestors\x20'none'\r\nX-DNS-Pref
+SF:etch-Control:\x20off\r\nX-Frame-Options:\x20DENY\r\nX-Download-Options:
+SF:\x20noopen\r\nX-Content-Type-Options:\x20nosniff\r\nReferrer-Policy:\x2
+SF:0no-referrer\r\nX-XSS-Protection:\x201;\x20mode=block\r\nAllow:\x20GET,
+SF:HEAD\r\nContent-Type:\x20text/html;\x20charset=utf-8\r\nContent-Length:
+SF:\x208\r\nETag:\x20W/\"8-ZRAf8oNBS3Bjb/SU2GYZCmbtmXg\"\r\nDate:\x20Sat,\
+SF:x2010\x20Jan\x202026\x2016:10:09\x20GMT\r\nConnection:\x20close\r\n\r\n
+SF:GET,HEA");
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 17.56 seconds
+
+C:\Users\MAK>
